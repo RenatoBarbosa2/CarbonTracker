@@ -1,0 +1,4 @@
+Tipo,ID,Valor1,Valor2
+FATOR,Valido1,1.0,1.0
+FATOR,ErroTexto,abc,1.0
+FATOR,Valido2,2.0,2.0

@@ -1,0 +1,6 @@
+Tipo,ID,Valor1,Valor2
+FATOR,Diesel,3.16,0.38
+FATOR,Gasolina,2.80,0.55
+CONSUMO,Camiao,0.35
+CONSUMO,Navio,0.05
+FATOR,Eletrico,0.0,0.0

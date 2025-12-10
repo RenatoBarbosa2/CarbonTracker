@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="23">
+      <module name="esii2526-grupol-carbontracker.buildSrc" target="23" />
+      <module name="esii2526-grupol-carbontracker.buildSrc.main" target="23" />
+      <module name="esii2526-grupol-carbontracker.buildSrc.test" target="23" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

@@ -1,0 +1,61 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'jacoco'
+    id 'pmd'
+}
+
+jar {
+    manifest {
+        attributes 'Specification-Title' : 'CarbonTracker'
+        attributes 'Specification-Version' : '1.0'
+        attributes 'Specification-Vendor' : 'ESTG'
+        attributes 'Implementation-Title' : 'carbonTracker'
+        attributes 'Implementation-Version' : 'build01'
+        attributes 'Implementation-Vendor' : 'ESTG'
+    }
+}
+
+tasks.register('zip', Zip) {
+    destinationDirectory = file(".")
+    archiveFileName = "backup.zip"
+    from "src"
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.0'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.0'
+    implementation 'com.opencsv:opencsv:5.9'
+
+}
+
+test {
+    useJUnitPlatform()
+    testLogging {
+        events "passed", "skipped", "failed", "standardOut", "standardError"
+    }
+}
+
+pmd {
+    consoleOutput = true
+    toolVersion = "7.2.0"
+    ignoreFailures = false
+    ruleSetFiles = files("src/main/resources/java/custom-pmd-ruleset.xml")
+    ruleSets = []
+}
+
+// Diz ao Gradle para gerar relatórios em XML (para o GitLab)
+// e HTML (para visualização humana)
+tasks.withType(Pmd).configureEach {
+    reports {
+        xml.required = true
+        html.required = true
+    }
+}
+
+
+build.finalizedBy zip, javadoc

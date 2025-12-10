@@ -1,0 +1,5 @@
+TO,500.0,10.0,Camiao Diesel,Diesel,0.8,0.1
+HO,Porto Leixoes,1000.0,0.25
+TO,1200.0,50.0,Navio Carga,HFO,1.0,0.0
+HO,Armazem Central,200.0,0.15
+TO,50.0,5.0,Carrinha Eletrica,Eletrico,0.5,0.5

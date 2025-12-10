@@ -1,0 +1,4 @@
+Tipo,ID,Valor1
+CONSUMO,Valido1,10.0
+CONSUMO,ErroZero,0.0
+CONSUMO,Valido2,20.0
